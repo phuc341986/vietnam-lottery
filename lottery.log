@@ -1,27 +1,26 @@
-2026-12-09 04:35:19,008 - INFO - Date range: 2026-12-08 to 2026-12-09
-2026-12-09 04:35:19,072 - INFO - Fetching XSMN from 2026-12-08 to 2026-12-09
-2026-12-09 04:35:19,154 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-07
-2026-12-09 04:35:19,156 - INFO - Successfully loaded existing data from data/xsmn.json
-2026-12-09 04:35:19,156 - INFO - Fetching XSMN: 2026-12-08
-2026-12-09 04:35:19,156 - INFO - Fetching URL: https://xoso.com.vn/xsmn-08-12-2026.html
-2026-12-09 04:35:20,275 - INFO - Response status: 200
-2026-12-09 04:35:20,289 - INFO - Found provinces: Bến Tre, Vũng Tàu, Bạc Liêu
-2026-12-09 04:35:20,290 - INFO - Successfully processed data for Bến Tre on 2026-12-08
-2026-12-09 04:35:20,290 - INFO - Successfully processed data for Vũng Tàu on 2026-12-08
-2026-12-09 04:35:20,290 - INFO - Successfully processed data for Bạc Liêu on 2026-12-08
-2026-12-09 04:35:20,290 - INFO - Successfully fetched 3 results for date 2026-12-08
-2026-12-09 04:35:20,290 - INFO - Fetching XSMN: 2026-12-09
-2026-12-09 04:35:20,290 - INFO - Fetching URL: https://xoso.com.vn/xsmn-09-12-2026.html
-2026-12-09 04:35:20,848 - INFO - Response status: 200
-2026-12-09 04:35:20,865 - INFO - Found provinces: Đồng Nai, Cần Thơ, Sóc Trăng
-2026-12-09 04:35:20,865 - WARNING - Skipping Đồng Nai for 2026-12-09 due to incomplete data: ['...']
-2026-12-09 04:35:20,865 - WARNING - No data or invalid data for XSMN on 2026-12-09
-2026-12-09 04:35:20,927 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-08
-2026-12-09 04:35:20,951 - INFO - Saved 1532 results to data/xsmn.json
-2026-12-09 04:35:20,967 - INFO - Saved 1532 records to data/xsmn.csv and data/xsmn.parquet
-2026-12-09 04:35:20,973 - INFO - Saved 1532 records to data/xsmn-2-digits.csv and data/xsmn-2-digits.parquet
-2026-12-09 04:35:20,994 - INFO - Saved 1532 records to data/xsmn-sparse.csv and data/xsmn-sparse.parquet
-2026-12-09 04:35:21,034 - INFO - Successfully saved sparse data to data/xsmn-sparse.json
-2026-12-09 04:35:21,035 - INFO - Successfully fetched 1/2 days of XSMN data
-2026-12-09 04:35:21,035 - INFO - Lottery Data Fetch Summary:
-XSMN: succeeded
+2026-12-09 05:05:01,485 - INFO - Date range: 2026-12-08 to 2026-12-09
+2026-12-09 05:05:01,539 - INFO - Fetching XSMT from 2026-12-08 to 2026-12-09
+2026-12-09 05:05:01,594 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-07
+2026-12-09 05:05:01,595 - INFO - Successfully loaded existing data from data/xsmt.json
+2026-12-09 05:05:01,595 - INFO - Fetching XSMT: 2026-12-08
+2026-12-09 05:05:01,595 - INFO - Fetching URL: https://xoso.com.vn/xsmt-08-12-2026.html
+2026-12-09 05:05:02,484 - INFO - Response status: 200
+2026-12-09 05:05:02,493 - INFO - Found provinces: Đắk Lắk, Quảng Nam
+2026-12-09 05:05:02,494 - INFO - Successfully processed data for Đắk Lắk on 2026-12-08
+2026-12-09 05:05:02,494 - INFO - Successfully processed data for Quảng Nam on 2026-12-08
+2026-12-09 05:05:02,494 - INFO - Successfully fetched 2 results for date 2026-12-08
+2026-12-09 05:05:02,494 - INFO - Fetching XSMT: 2026-12-09
+2026-12-09 05:05:02,494 - INFO - Fetching URL: https://xoso.com.vn/xsmt-09-12-2026.html
+2026-12-09 05:05:03,114 - INFO - Response status: 200
+2026-12-09 05:05:03,126 - INFO - Found provinces: Đà Nẵng, Khánh Hòa
+2026-12-09 05:05:03,126 - WARNING - Skipping Đà Nẵng for 2026-12-09 due to incomplete data: ['...']
+2026-12-09 05:05:03,126 - WARNING - No data or invalid data for XSMT on 2026-12-09
+2026-12-09 05:05:03,180 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-08
+2026-12-09 05:05:03,200 - INFO - Saved 1180 results to data/xsmt.json
+2026-12-09 05:05:03,221 - INFO - Saved 1180 records to data/xsmt.csv and data/xsmt.parquet
+2026-12-09 05:05:03,227 - INFO - Saved 1180 records to data/xsmt-2-digits.csv and data/xsmt-2-digits.parquet
+2026-12-09 05:05:03,281 - INFO - Saved 1180 records to data/xsmt-sparse.csv and data/xsmt-sparse.parquet
+2026-12-09 05:05:03,323 - INFO - Successfully saved sparse data to data/xsmt-sparse.json
+2026-12-09 05:05:03,324 - INFO - Successfully fetched 1/2 days of XSMT data
+2026-12-09 05:05:03,324 - INFO - Lottery Data Fetch Summary:
+XSMT: succeeded
