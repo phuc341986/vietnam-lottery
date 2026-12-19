@@ -1,17 +1,22 @@
-2026-12-18 23:55:19,568 - INFO - Date range: 2026-12-18 to 2026-12-18
-2026-12-18 23:55:19,682 - INFO - Fetching XSMB from 2026-12-18 to 2026-12-18
-2026-12-18 23:55:19,732 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-17
-2026-12-18 23:55:19,732 - INFO - Successfully loaded existing data from data/xsmb.json
-2026-12-18 23:55:19,733 - INFO - Fetching XSMB: 2026-12-18
-2026-12-18 23:55:19,733 - INFO - Fetching URL: https://xoso.com.vn/xsmb-18-12-2026.html
-2026-12-18 23:55:20,263 - INFO - Response status: 200
-2026-12-18 23:55:20,281 - INFO - Successfully fetched data for 2026-12-18
-2026-12-18 23:55:20,317 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-18
-2026-12-18 23:55:20,331 - INFO - Saved 494 results to data/xsmb.json
-2026-12-18 23:55:20,344 - INFO - Saved 494 records to data/xsmb.csv and data/xsmb.parquet
-2026-12-18 23:55:20,350 - INFO - Saved 494 records to data/xsmb-2-digits.csv and data/xsmb-2-digits.parquet
-2026-12-18 23:55:20,365 - INFO - Saved 494 records to data/xsmb-sparse.csv and data/xsmb-sparse.parquet
-2026-12-18 23:55:20,410 - INFO - Successfully saved sparse data to data/xsmb-sparse.json
-2026-12-18 23:55:20,411 - INFO - Successfully fetched 1/1 days of XSMB data
-2026-12-18 23:55:20,411 - INFO - Lottery Data Fetch Summary:
-XSMB: succeeded
+2026-12-19 22:12:23,904 - INFO - Date range: 2026-12-19 to 2026-12-19
+2026-12-19 22:12:23,963 - INFO - Fetching XSMN from 2026-12-19 to 2026-12-19
+2026-12-19 22:12:24,051 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-18
+2026-12-19 22:12:24,053 - INFO - Successfully loaded existing data from data/xsmn.json
+2026-12-19 22:12:24,054 - INFO - Fetching XSMN: 2026-12-19
+2026-12-19 22:12:24,054 - INFO - Fetching URL: https://xoso.com.vn/xsmn-19-12-2026.html
+2026-12-19 22:12:24,685 - INFO - Response status: 200
+2026-12-19 22:12:24,700 - INFO - Found provinces: TPHCM, Long An, Bình Phước, Hậu Giang
+2026-12-19 22:12:24,701 - INFO - Successfully processed data for TPHCM on 2026-12-19
+2026-12-19 22:12:24,701 - INFO - Successfully processed data for Long An on 2026-12-19
+2026-12-19 22:12:24,701 - INFO - Successfully processed data for Bình Phước on 2026-12-19
+2026-12-19 22:12:24,701 - INFO - Successfully processed data for Hậu Giang on 2026-12-19
+2026-12-19 22:12:24,701 - INFO - Successfully fetched 4 results for date 2026-12-19
+2026-12-19 22:12:24,768 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-19
+2026-12-19 22:12:24,793 - INFO - Saved 1567 results to data/xsmn.json
+2026-12-19 22:12:24,810 - INFO - Saved 1567 records to data/xsmn.csv and data/xsmn.parquet
+2026-12-19 22:12:24,817 - INFO - Saved 1567 records to data/xsmn-2-digits.csv and data/xsmn-2-digits.parquet
+2026-12-19 22:12:24,838 - INFO - Saved 1567 records to data/xsmn-sparse.csv and data/xsmn-sparse.parquet
+2026-12-19 22:12:24,879 - INFO - Successfully saved sparse data to data/xsmn-sparse.json
+2026-12-19 22:12:24,880 - INFO - Successfully fetched 1/1 days of XSMN data
+2026-12-19 22:12:24,880 - INFO - Lottery Data Fetch Summary:
+XSMN: succeeded
