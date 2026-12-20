@@ -1,21 +1,21 @@
-2026-12-20 22:27:24,521 - INFO - Date range: 2026-12-20 to 2026-12-20
-2026-12-20 22:27:24,576 - INFO - Fetching XSMN from 2026-12-20 to 2026-12-20
-2026-12-20 22:27:24,658 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-19
-2026-12-20 22:27:24,661 - INFO - Successfully loaded existing data from data/xsmn.json
-2026-12-20 22:27:24,661 - INFO - Fetching XSMN: 2026-12-20
-2026-12-20 22:27:24,661 - INFO - Fetching URL: https://xoso.com.vn/xsmn-20-12-2026.html
-2026-12-20 22:27:25,072 - INFO - Response status: 200
-2026-12-20 22:27:25,086 - INFO - Found provinces: Tiền Giang, Kiên Giang, Đà Lạt
-2026-12-20 22:27:25,087 - INFO - Successfully processed data for Tiền Giang on 2026-12-20
-2026-12-20 22:27:25,087 - INFO - Successfully processed data for Kiên Giang on 2026-12-20
-2026-12-20 22:27:25,087 - INFO - Successfully processed data for Đà Lạt on 2026-12-20
-2026-12-20 22:27:25,087 - INFO - Successfully fetched 3 results for date 2026-12-20
-2026-12-20 22:27:25,151 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-20
-2026-12-20 22:27:25,176 - INFO - Saved 1570 results to data/xsmn.json
-2026-12-20 22:27:25,194 - INFO - Saved 1570 records to data/xsmn.csv and data/xsmn.parquet
-2026-12-20 22:27:25,200 - INFO - Saved 1570 records to data/xsmn-2-digits.csv and data/xsmn-2-digits.parquet
-2026-12-20 22:27:25,222 - INFO - Saved 1570 records to data/xsmn-sparse.csv and data/xsmn-sparse.parquet
-2026-12-20 22:27:25,263 - INFO - Successfully saved sparse data to data/xsmn-sparse.json
-2026-12-20 22:27:25,263 - INFO - Successfully fetched 1/1 days of XSMN data
-2026-12-20 22:27:25,263 - INFO - Lottery Data Fetch Summary:
-XSMN: succeeded
+2026-12-20 22:50:19,767 - INFO - Date range: 2026-12-20 to 2026-12-20
+2026-12-20 22:50:19,840 - INFO - Fetching XSMT from 2026-12-20 to 2026-12-20
+2026-12-20 22:50:19,929 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-19
+2026-12-20 22:50:19,931 - INFO - Successfully loaded existing data from data/xsmt.json
+2026-12-20 22:50:19,931 - INFO - Fetching XSMT: 2026-12-20
+2026-12-20 22:50:19,932 - INFO - Fetching URL: https://xoso.com.vn/xsmt-20-12-2026.html
+2026-12-20 22:50:20,743 - INFO - Response status: 200
+2026-12-20 22:50:20,758 - INFO - Found provinces: Khánh Hòa, Kon Tum, Huế
+2026-12-20 22:50:20,758 - INFO - Successfully processed data for Khánh Hòa on 2026-12-20
+2026-12-20 22:50:20,758 - INFO - Successfully processed data for Kon Tum on 2026-12-20
+2026-12-20 22:50:20,758 - INFO - Successfully processed data for Huế on 2026-12-20
+2026-12-20 22:50:20,758 - INFO - Successfully fetched 3 results for date 2026-12-20
+2026-12-20 22:50:20,820 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-20
+2026-12-20 22:50:20,842 - INFO - Saved 1210 results to data/xsmt.json
+2026-12-20 22:50:20,863 - INFO - Saved 1210 records to data/xsmt.csv and data/xsmt.parquet
+2026-12-20 22:50:20,892 - INFO - Saved 1210 records to data/xsmt-2-digits.csv and data/xsmt-2-digits.parquet
+2026-12-20 22:50:20,916 - INFO - Saved 1210 records to data/xsmt-sparse.csv and data/xsmt-sparse.parquet
+2026-12-20 22:50:20,959 - INFO - Successfully saved sparse data to data/xsmt-sparse.json
+2026-12-20 22:50:20,960 - INFO - Successfully fetched 1/1 days of XSMT data
+2026-12-20 22:50:20,960 - INFO - Lottery Data Fetch Summary:
+XSMT: succeeded
