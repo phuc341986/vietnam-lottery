@@ -1,17 +1,21 @@
-2026-12-26 23:58:27,022 - INFO - Date range: 2026-12-26 to 2026-12-26
-2026-12-26 23:58:27,129 - INFO - Fetching XSMB from 2026-12-26 to 2026-12-26
-2026-12-26 23:58:27,172 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-25
-2026-12-26 23:58:27,173 - INFO - Successfully loaded existing data from data/xsmb.json
-2026-12-26 23:58:27,174 - INFO - Fetching XSMB: 2026-12-26
-2026-12-26 23:58:27,174 - INFO - Fetching URL: https://xoso.com.vn/xsmb-26-12-2026.html
-2026-12-26 23:58:27,711 - INFO - Response status: 200
-2026-12-26 23:58:27,726 - INFO - Successfully fetched data for 2026-12-26
-2026-12-26 23:58:27,759 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-26
-2026-12-26 23:58:27,771 - INFO - Saved 502 results to data/xsmb.json
-2026-12-26 23:58:27,788 - INFO - Saved 502 records to data/xsmb.csv and data/xsmb.parquet
-2026-12-26 23:58:27,794 - INFO - Saved 502 records to data/xsmb-2-digits.csv and data/xsmb-2-digits.parquet
-2026-12-26 23:58:27,807 - INFO - Saved 502 records to data/xsmb-sparse.csv and data/xsmb-sparse.parquet
-2026-12-26 23:58:27,848 - INFO - Successfully saved sparse data to data/xsmb-sparse.json
-2026-12-26 23:58:27,848 - INFO - Successfully fetched 1/1 days of XSMB data
-2026-12-26 23:58:27,848 - INFO - Lottery Data Fetch Summary:
-XSMB: succeeded
+2026-12-27 23:38:54,255 - INFO - Date range: 2026-12-27 to 2026-12-27
+2026-12-27 23:38:54,302 - INFO - Fetching XSMN from 2026-12-27 to 2026-12-27
+2026-12-27 23:38:54,360 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-26
+2026-12-27 23:38:54,363 - INFO - Successfully loaded existing data from data/xsmn.json
+2026-12-27 23:38:54,363 - INFO - Fetching XSMN: 2026-12-27
+2026-12-27 23:38:54,363 - INFO - Fetching URL: https://xoso.com.vn/xsmn-27-12-2026.html
+2026-12-27 23:38:55,169 - INFO - Response status: 200
+2026-12-27 23:38:55,178 - INFO - Found provinces: Tiền Giang, Kiên Giang, Đà Lạt
+2026-12-27 23:38:55,178 - INFO - Successfully processed data for Tiền Giang on 2026-12-27
+2026-12-27 23:38:55,178 - INFO - Successfully processed data for Kiên Giang on 2026-12-27
+2026-12-27 23:38:55,178 - INFO - Successfully processed data for Đà Lạt on 2026-12-27
+2026-12-27 23:38:55,178 - INFO - Successfully fetched 3 results for date 2026-12-27
+2026-12-27 23:38:55,222 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-27
+2026-12-27 23:38:55,238 - INFO - Saved 1592 results to data/xsmn.json
+2026-12-27 23:38:55,254 - INFO - Saved 1592 records to data/xsmn.csv and data/xsmn.parquet
+2026-12-27 23:38:55,259 - INFO - Saved 1592 records to data/xsmn-2-digits.csv and data/xsmn-2-digits.parquet
+2026-12-27 23:38:55,274 - INFO - Saved 1592 records to data/xsmn-sparse.csv and data/xsmn-sparse.parquet
+2026-12-27 23:38:55,301 - INFO - Successfully saved sparse data to data/xsmn-sparse.json
+2026-12-27 23:38:55,301 - INFO - Successfully fetched 1/1 days of XSMN data
+2026-12-27 23:38:55,301 - INFO - Lottery Data Fetch Summary:
+XSMN: succeeded
