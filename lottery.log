@@ -1,27 +1,34 @@
-2027-01-01 00:31:33,675 - INFO - Date range: 2026-12-31 to 2027-01-01
-2027-01-01 00:31:33,749 - INFO - Fetching XSMN from 2026-12-31 to 2027-01-01
-2027-01-01 00:31:33,852 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-30
-2027-01-01 00:31:33,854 - INFO - Successfully loaded existing data from data/xsmn.json
-2027-01-01 00:31:33,855 - INFO - Fetching XSMN: 2026-12-31
-2027-01-01 00:31:33,855 - INFO - Fetching URL: https://xoso.com.vn/xsmn-31-12-2026.html
-2027-01-01 00:31:34,332 - INFO - Response status: 200
-2027-01-01 00:31:34,353 - INFO - Found provinces: Tây Ninh, An Giang, Bình Thuận
-2027-01-01 00:31:34,354 - INFO - Successfully processed data for Tây Ninh on 2026-12-31
-2027-01-01 00:31:34,354 - INFO - Successfully processed data for An Giang on 2026-12-31
-2027-01-01 00:31:34,354 - INFO - Successfully processed data for Bình Thuận on 2026-12-31
-2027-01-01 00:31:34,354 - INFO - Successfully fetched 3 results for date 2026-12-31
-2027-01-01 00:31:34,354 - INFO - Fetching XSMN: 2027-01-01
-2027-01-01 00:31:34,355 - INFO - Fetching URL: https://xoso.com.vn/xsmn-01-01-2027.html
-2027-01-01 00:31:34,613 - INFO - Response status: 200
-2027-01-01 00:31:34,637 - INFO - Found provinces: Vĩnh Long, Bình Dương, Trà Vinh
-2027-01-01 00:31:34,638 - WARNING - Skipping Vĩnh Long for 2027-01-01 due to incomplete data: ['...']
-2027-01-01 00:31:34,638 - WARNING - No data or invalid data for XSMN on 2027-01-01
-2027-01-01 00:31:34,716 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-31
-2027-01-01 00:31:34,748 - INFO - Saved 1604 results to data/xsmn.json
-2027-01-01 00:31:34,769 - INFO - Saved 1604 records to data/xsmn.csv and data/xsmn.parquet
-2027-01-01 00:31:34,777 - INFO - Saved 1604 records to data/xsmn-2-digits.csv and data/xsmn-2-digits.parquet
-2027-01-01 00:31:34,807 - INFO - Saved 1604 records to data/xsmn-sparse.csv and data/xsmn-sparse.parquet
-2027-01-01 00:31:34,860 - INFO - Successfully saved sparse data to data/xsmn-sparse.json
-2027-01-01 00:31:34,861 - INFO - Successfully fetched 1/2 days of XSMN data
-2027-01-01 00:31:34,861 - INFO - Lottery Data Fetch Summary:
-XSMN: succeeded
+2027-01-01 01:12:08,495 - INFO - Date range: 2026-12-30 to 2027-01-01
+2027-01-01 01:12:08,555 - INFO - Fetching XSMT from 2026-12-30 to 2027-01-01
+2027-01-01 01:12:08,634 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-29
+2027-01-01 01:12:08,637 - INFO - Successfully loaded existing data from data/xsmt.json
+2027-01-01 01:12:08,637 - INFO - Fetching XSMT: 2026-12-30
+2027-01-01 01:12:08,637 - INFO - Fetching URL: https://xoso.com.vn/xsmt-30-12-2026.html
+2027-01-01 01:12:09,410 - INFO - Response status: 200
+2027-01-01 01:12:09,422 - INFO - Found provinces: Đà Nẵng, Khánh Hòa
+2027-01-01 01:12:09,423 - INFO - Successfully processed data for Đà Nẵng on 2026-12-30
+2027-01-01 01:12:09,423 - INFO - Successfully processed data for Khánh Hòa on 2026-12-30
+2027-01-01 01:12:09,423 - INFO - Successfully fetched 2 results for date 2026-12-30
+2027-01-01 01:12:09,423 - INFO - Fetching XSMT: 2026-12-31
+2027-01-01 01:12:09,423 - INFO - Fetching URL: https://xoso.com.vn/xsmt-31-12-2026.html
+2027-01-01 01:12:09,657 - INFO - Response status: 200
+2027-01-01 01:12:09,674 - INFO - Found provinces: Quảng Bình, Bình Định, Quảng Trị
+2027-01-01 01:12:09,674 - INFO - Successfully processed data for Quảng Bình on 2026-12-31
+2027-01-01 01:12:09,674 - INFO - Successfully processed data for Bình Định on 2026-12-31
+2027-01-01 01:12:09,674 - INFO - Successfully processed data for Quảng Trị on 2026-12-31
+2027-01-01 01:12:09,674 - INFO - Successfully fetched 3 results for date 2026-12-31
+2027-01-01 01:12:09,674 - INFO - Fetching XSMT: 2027-01-01
+2027-01-01 01:12:09,674 - INFO - Fetching URL: https://xoso.com.vn/xsmt-01-01-2027.html
+2027-01-01 01:12:09,922 - INFO - Response status: 200
+2027-01-01 01:12:09,935 - INFO - Found provinces: Gia Lai, Ninh Thuận
+2027-01-01 01:12:09,935 - WARNING - Skipping Gia Lai for 2027-01-01 due to incomplete data: ['...']
+2027-01-01 01:12:09,935 - WARNING - No data or invalid data for XSMT on 2027-01-01
+2027-01-01 01:12:09,989 - INFO - Generated dataframes with data from 2025-08-08 to 2026-12-31
+2027-01-01 01:12:10,007 - INFO - Saved 1236 results to data/xsmt.json
+2027-01-01 01:12:10,024 - INFO - Saved 1236 records to data/xsmt.csv and data/xsmt.parquet
+2027-01-01 01:12:10,030 - INFO - Saved 1236 records to data/xsmt-2-digits.csv and data/xsmt-2-digits.parquet
+2027-01-01 01:12:10,050 - INFO - Saved 1236 records to data/xsmt-sparse.csv and data/xsmt-sparse.parquet
+2027-01-01 01:12:10,088 - INFO - Successfully saved sparse data to data/xsmt-sparse.json
+2027-01-01 01:12:10,088 - INFO - Successfully fetched 2/3 days of XSMT data
+2027-01-01 01:12:10,088 - INFO - Lottery Data Fetch Summary:
+XSMT: succeeded
